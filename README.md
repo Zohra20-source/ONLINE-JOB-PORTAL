@@ -1,1 +1,1 @@
-# ONLINE-JOB-PORTAL
+A full-stack Online Job Portal developed using Java, MySQL, HTML, CSS, and JavaScript. The platform allows job seekers to search and apply for jobs, and employers to post vacancies and manage applications efficiently.
